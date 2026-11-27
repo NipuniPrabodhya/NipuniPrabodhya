@@ -34,7 +34,7 @@ I enjoy building practical solutions that combine **hardware, software, automati
 
 <p>
 <img src="https://skillicons.dev/icons?i=arduino,c,cpp,python&perline=12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/platformio/platformio-original.svg" width="48" height="48" alt="PlatformIO" />
+<img src="https://cdn.simpleicons.org/platformio/F5822A" width="48" height="48" title="PlatformIO" />
 </p>
 
 `ESP32` `ESP8266` `PLC` `HMI` `Sensors` `Industrial IoT` `Modbus` `MQTT`
@@ -43,6 +43,7 @@ I enjoy building practical solutions that combine **hardware, software, automati
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,anaconda&perline=12" />
+<img src="https://cdn.worldvectorlogo.com/logos/power-bi.svg" width="48" height="48" alt="Power BI" />
 </p>
 
 `Machine Learning` `Deep Learning` `Computer Vision` `LSTM` `NumPy` `Pandas` `Power BI` `Data Analytics`
@@ -50,7 +51,8 @@ I enjoy building practical solutions that combine **hardware, software, automati
 ### ⚙️ Development Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,eclipse,postman,docker,linux,figma&perline=12" />
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,eclipse,postman,docker,linux,figma&perline=12" />
+<img src="https://cdn.worldvectorlogo.com/logos/power-apps.svg" width="48" height="48" alt="Power Apps" />
 </p>
 
 `Power Apps` `Power Automate` `Power BI` `GitHub Actions`
