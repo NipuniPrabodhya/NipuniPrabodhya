@@ -11,37 +11,59 @@ I enjoy building practical solutions that combine **hardware, software, automati
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming
+
+### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,r,js,ts" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,r,js,ts,kotlin&perline=12" />
 </p>
 
 ### 🌐 Web & Software Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,spring,mongodb,mysql,bootstrap,tailwind&perline=12" />
 </p>
 
-### 🔌 IoT & Embedded Systems
+### 🗄️ Databases & Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=arduino" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,nodejs,express,spring&perline=12" />
 </p>
 
-`ESP32` `PLC` `HMI` `Sensors` `Industrial IoT`
-
-### 🤖 AI & Data
+### 🔌 IoT, Embedded Systems & Automation
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" />
+<img src="https://skillicons.dev/icons?i=arduino,c,cpp,python&perline=12" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/platformio/platformio-original.svg" width="48" height="48" alt="PlatformIO" />
 </p>
 
-`Machine Learning` `Computer Vision` `NumPy` `Pandas` `Power BI`
+`ESP32` `ESP8266` `PLC` `HMI` `Sensors` `Industrial IoT` `Modbus` `MQTT`
 
-### 🛠️ Engineering & Design
+### 🤖 Artificial Intelligence & Data Science
 
-`MATLAB` `SolidWorks` `EasyEDA` `PlatformIO` `ISPSoft` `DOPSoft` `Nextion`
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,anaconda&perline=12" />
+</p>
+
+`Machine Learning` `Deep Learning` `Computer Vision` `LSTM` `NumPy` `Pandas` `Power BI` `Data Analytics`
+
+### ⚙️ Development Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,eclipse,postman,docker,linux,figma&perline=12" />
+</p>
+
+`Power Apps` `Power Automate` `Power BI` `GitHub Actions`
+
+### 🛠️ Engineering, CAD & Electronics Design
+
+<p>
+<img src="https://skillicons.dev/icons?i=matlab,autocad&perline=12" />
+<img src="https://www.svgrepo.com/show/508968/solidworks.svg" width="48" height="48" alt="SolidWorks" />
+<img src="https://cdn.simpleicons.org/easyeda/1765F6" width="48" height="48" alt="EasyEDA" />
+</p>
+
+`ISPSoft` `DOPSoft` `Nextion`
 
 ---
 
@@ -54,9 +76,8 @@ I enjoy building practical solutions that combine **hardware, software, automati
 | 📱 **To-Do Mobile App** | Mobile task management application. | Android · Java/Kotlin |
 | 🦺 **Smart Safety Jacket** | ESP32-based wearable system using sensors for monitoring. | ESP32 · MPU6050 |
 | 🎨 **FitFlow UI/UX** | Fitness application interface design and redesign. | Figma · UI/UX |
-| 🔌 **Sewing Machine IoT Monitoring** | IoT-based monitoring of machine power, runtime and RPM. | ESP32 · Arduino · Sensors |
-| 🏭 **Moulding Machine IoT System** | Industrial IoT solution for monitoring machine operation. | ESP32 · Sensors · IoT |
-| 📦 **Pack Counter** | Automated counting system with an HMI interface. | Arduino Mega · Nextion |
+| 🏭 **Machine IoT System** | Industrial IoT solution for monitoring machine operation. | ESP32 · Sensors · IoT |
+| 📦 **Piece Counting system** | Automated counting system with an HMI interface. | Arduino Mega · Nextion |
 | 👁️ **Logo Detection System** | Computer vision-based logo detection for industrial applications. | Python · OpenCV |
 | 🌦️ **AI Weather Prediction** | Machine learning project for temperature prediction and precipitation classification. | Python · LSTM · ML |
 
