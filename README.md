@@ -52,7 +52,7 @@ I enjoy building practical solutions that combine **hardware, software, automati
 
 <p>
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,eclipse,postman,docker,linux,figma&perline=12" />
-<img src="https://img.icons8.com/color/48/microsoft-power-apps.png" width="48" alt="Power Apps" />
+<img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/power-platform/power-apps.svg" width="48" height="48" alt="Power Apps" />
 </p>
 
 `Power Apps` `Power Automate` `Power BI` `GitHub Actions`
