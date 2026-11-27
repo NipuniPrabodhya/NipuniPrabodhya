@@ -43,7 +43,7 @@ I enjoy building practical solutions that combine **hardware, software, automati
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,anaconda&perline=12" />
-<img src="https://cdn.worldvectorlogo.com/logos/power-bi.svg" width="48" height="48" alt="Power BI" />
+<img src="https://img.icons8.com/color/48/power-bi.png" width="48" alt="Power BI" />
 </p>
 
 `Machine Learning` `Deep Learning` `Computer Vision` `LSTM` `NumPy` `Pandas` `Power BI` `Data Analytics`
@@ -52,7 +52,7 @@ I enjoy building practical solutions that combine **hardware, software, automati
 
 <p>
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,eclipse,postman,docker,linux,figma&perline=12" />
-<img src="https://cdn.worldvectorlogo.com/logos/power-apps.svg" width="48" height="48" alt="Power Apps" />
+<img src="https://img.icons8.com/color/48/microsoft-power-apps.png" width="48" alt="Power Apps" />
 </p>
 
 `Power Apps` `Power Automate` `Power BI` `GitHub Actions`
@@ -61,7 +61,7 @@ I enjoy building practical solutions that combine **hardware, software, automati
 
 <p>
 <img src="https://skillicons.dev/icons?i=matlab,autocad&perline=12" />
-<img src="https://www.svgrepo.com/show/508968/solidworks.svg" width="48" height="48" alt="SolidWorks" />
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/solidworks.png" width="48" alt="SolidWorks" />
 <img src="https://cdn.simpleicons.org/easyeda/1765F6" width="48" height="48" alt="EasyEDA" />
 </p>
 
